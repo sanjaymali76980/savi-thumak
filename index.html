@@ -154,12 +154,26 @@
       audio.addEventListener("pause", () => control.classList.add("paused"));
 
       // —— NEW LYRIC SYNC LOGIC —— 
-      const lyrics = [
-        { time:    0, text: "AARE JAB TU, BHADAKTI HAIN" },
-        { time: 2200, text: "DIL PE CHALE" },
-        { time: 3800, text: "GOLIYAAN..., ... ... ... ... ..." },
-        { time: 5700, text: "HAAYE..." },
-      ];
+        const lyrics = [
+          { time:    0, text: "TEEJI TEEJI VAAR " },
+          { time: 1500, text: "MAINU AAP LEN AAGYA" },
+          { time: 3000, text: "HO AAP LEN AAGYA " },
+          { time: 4500, text: "AAP LEN AAGYA" },
+          { time: 6000, text: "OYE TEEJI TEEJI VAAR" },
+          { time: 7500, text: "MAINU AAP LEN AAGYA" },
+          { time: 9000, text: "AAP LEN AAGYA" },
+          { time: 10500, text: "DO GALLAN SUNA GAYA" },
+          { time: 12000, text: "THUMAK THUMAK JAIYE" },
+          { time: 14000, text: "MAHIYE DE NAAL" },
+          { time: 16000, text: "THUMAK THUMAK JAIYE" },
+          { time: 17500, text: "MAHIYE DE NAAL" },
+          { time: 19500, text: "THUMAK THUMAK JAIYE" },
+          { time: 21000, text: "MAHIYE DE NAAL" },
+          { time: 22000, text: "THUMAK THUMAK JAIYE" },
+          { time: 23500, text: "MAHIYE DE NAAL" },
+          { time: 25000, text: "HOY SOLA AAN BHAI " },
+          { time: 26000, text: "KURBANA ODE NAAL" },
+        ];
 
       let shown = new Set();
       let lastTime = 0;
